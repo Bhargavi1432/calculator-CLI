@@ -1,0 +1,51 @@
+/* Styles for the whole page */
+body {
+  background-color: #111;          /* Dark background */
+  font-family: monospace;          /* Terminal-style font */
+  display: flex;                   /* Enables flexbox */
+  justify-content: center;         /* Center horizontally */
+  align-items: center;             /* Center vertically */
+  height: 100vh;                   /* Full viewport height */
+  margin: 0;                       /* Remove default margin */
+}
+
+/* Terminal window styling */
+.terminal {
+  background-color: #000;          /* Black terminal background */
+  color: #0f0;                     /* Green text */
+  width: 500px;                    /* Terminal width */
+  height: 300px;                   /* Terminal height */
+  padding: 10px;                   /* Inner spacing */
+  box-sizing: border-box;          /* Include padding in size */
+  border-radius: 6px;              /* Rounded corners */
+  display: flex;
+  flex-direction: column;          /* Stack elements vertically */
+}
+
+/* Output area */
+#output {
+  flex: 1;                         /* Take remaining space */
+  overflow-y: auto;                /* Enable vertical scrolling */
+  margin-bottom: 5px;              /* Space above input line */
+}
+
+/* Input line container */
+.input-line {
+  display: flex;                   /* Prompt and input in one row */
+}
+
+/* Prompt symbol styling */
+.prompt {
+  margin-right: 5px;               /* Space after '>' */
+}
+
+/* Input field styling */
+input {
+  background: transparent;         /* No background */
+  border: none;                    /* No border */
+  color: #0f0;                     /* Green text */
+  outline: none;                   /* Remove focus outline */
+  width: 100%;                     /* Fill available space */
+  font-family: monospace;          /* Terminal font */
+  font-size: 16px;
+}
